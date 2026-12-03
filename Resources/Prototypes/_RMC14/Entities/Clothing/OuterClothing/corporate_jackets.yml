@@ -237,7 +237,10 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Coats/Corporate/corporate_manager.rsi
   - type: CMArmor
     melee: 10
-    bullet: 10
+    bullet: 20
+    bio: 20
+    explosionarmor: 20
+    #armor_internaldamage: 10
 
 - type: entity
   parent: RMCJacketWindbreaker
