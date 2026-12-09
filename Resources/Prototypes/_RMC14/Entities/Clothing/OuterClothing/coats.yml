@@ -1035,9 +1035,12 @@
     melee: 15
     bullet: 15
     bio: 20
-    explosionArmor: 0
+    explosionArmor: 10
+    #armor_internaldamage: 10
+    coverage:
+    - Torso
+    - Arms
   # TODO give temperature protection
-  # TODO 10 internal damage armor
 
 - type: entity
   parent: RMCCoatSnow
@@ -1065,10 +1068,7 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Coats/Snowsuits/normal.rsi # TODO cool sprite
   - type: CMHardArmor
   - type: CMArmor
-    melee: 15
     bullet: 20
-    bio: 20
-    explosionArmor: 0
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_VERY_LIGHT
     walkModifier: 0.897
     sprintModifier: 0.897
@@ -1147,8 +1147,6 @@
   - type: CMArmor
     melee: 20
     bullet: 20
-    bio: 20
-    explosionArmor: 0
 
 - type: entity
   parent: RMCCoatSnow

@@ -75,10 +75,11 @@
   - type: Clothing
     sprite: _RMC14/Objects/Clothing/OuterClothing/TSE/para.rsi
   - type: CMArmor
-    melee: 15
-    bullet: 15
-    bio: 10
-    explosionArmor: 10
+    melee: 10
+    bullet: 10
+    coverage:
+    - Chest
+    - Arms 
     
 - type: entity 
   parent: [RMCAllowSuitStorageClothingJacketMB, RMCBaseJacket]
