@@ -386,6 +386,9 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Coats/aso/black.rsi
   - type: CMArmor
     melee: 10
+    bullet: 10
+    coverage:
+    - Chest
 
 - type: entity
   parent: RMCBaseJacket
@@ -399,6 +402,9 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Coats/aso/white.rsi
   - type: CMArmor
     melee: 10
+    bullet: 10
+    coverage:
+    - Chest
 
 - type: entity
   parent: RMCBaseJacket
@@ -412,6 +418,7 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Coats/aso/black_alt.rsi
   - type: CMArmor
     melee: 10
+    bullet: 10 # these have sleeves
 
 - type: entity
   parent: RMCCoatASOBlackAlt
@@ -477,6 +484,9 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Coats/CO/bomber.rsi
   - type: CMArmor
     melee: 10
+    bullet: 10
+    bio: 10
+    #armor_internaldamage: 10
   - type: Appearance
   - type: Foldable
     canFoldInsideContainer: true
@@ -513,6 +523,9 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Coats/bomber_red.rsi
   - type: Clothing
     sprite: _RMC14/Objects/Clothing/OuterClothing/Coats/bomber_red.rsi
+  - type: CMArmor
+    melee: 10
+    bullet: 10
 
 - type: entity
   parent: RMCCoatBomberRed
@@ -543,6 +556,9 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Coats/bomber_black.rsi
   - type: Clothing
     sprite: _RMC14/Objects/Clothing/OuterClothing/Coats/bomber_black.rsi
+  - type: CMArmor
+    melee: 0
+    bullet: 0
 
 - type: entity
   parent: CMCoatCO
@@ -556,6 +572,9 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Coats/CO/formal_black.rsi
   - type: CMArmor
     melee: 10
+    bullet: 10
+    bio: 10
+    #armor_internaldamage: 10
 
 - type: entity
   parent: CMCoatCO
@@ -569,6 +588,9 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Coats/CO/formal_white.rsi
   - type: CMArmor
     melee: 10
+    bullet: 10
+    bio: 10
+    #armor_internaldamage: 10
 
 - type: entity
   parent: CMCoatCO
@@ -644,8 +666,7 @@
   - type: CMArmor
     melee: 10
     bullet: 10
-    coverage:
-    - Torso
+
 - type: entity
   parent: [CMCoatOfficer, RMCBaseJacketButtonable]
   id: RMCCoatService
@@ -659,8 +680,6 @@
   - type: CMArmor
     melee: 10
     bullet: 10
-    coverage:
-    - Torso
   - type: Appearance
   - type: ItemCamouflage
     camouflageVariations:
@@ -773,8 +792,6 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Synthetic/synth_utility.rsi
   - type: Clothing
     sprite: _RMC14/Objects/Clothing/OuterClothing/Synthetic/synth_utility.rsi
-  - type: CMArmor
-    melee: 10
   - type: Appearance
 
 # Normal utility vest
@@ -1138,7 +1155,7 @@
   parent: RMCCoatSnow
   id: RMCCoatSnowSoviet
   name: soviet snowcoat
-  description: A winter coat made in some desolate snowplanet. This wintercoat was made from the fur of local wildlife which donated their fur for the greater good of SPP!
+  description: A winter coat made in some desolate snow planet. This winter coat was made from the fur of local wildlife which donated their fur for the greater good of SPP!
   components:
   - type: Sprite
     sprite: _RMC14/Objects/Clothing/OuterClothing/Coats/Snowsuits/soviet.rsi

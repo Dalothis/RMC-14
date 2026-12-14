@@ -40,6 +40,7 @@
     bullet: 25
     bio: 15
     explosionArmor: 25
+    #armor_internaldamage: 25
   - type: RMCArmorSpeedTier
     speedTier: medium
   - type: ClothingSpeedModifier

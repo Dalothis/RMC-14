@@ -147,6 +147,10 @@
     bullet: 15
     bio: 10
     explosionArmor: 10
+    #armor_internaldamage: 10
+    coverage:
+    - Torso
+    - Arms
 
 - type: entity
   parent: RMCCoatTSEPA
@@ -180,6 +184,12 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/TSE/TSEPA/highvis_vest.rsi
   - type: Clothing
     sprite: _RMC14/Objects/Clothing/OuterClothing/TSE/TSEPA/highvis_vest.rsi
+  - type: CMArmor
+    melee: 0
+    bullet: 0
+    bio: 0
+    explosionArmor: 0
+    #armor_internaldamage: 0
 
 # SPP PCG
 

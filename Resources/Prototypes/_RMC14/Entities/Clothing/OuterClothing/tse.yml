@@ -13,6 +13,9 @@
     bullet: 20
     bio: 20
     explosionArmor: 10
+    #armor_internaldamage: 15
+    coverage:
+    - Torso
 
 - type: entity
   id: RMCBaseTSEArmor

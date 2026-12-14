@@ -84,6 +84,7 @@
     bio: 15
     bullet: 10
     explosionArmor: 10
+    #armor_internaldamage: 10
     coverage:
     - AllButHead
   - type: CMHardArmor
