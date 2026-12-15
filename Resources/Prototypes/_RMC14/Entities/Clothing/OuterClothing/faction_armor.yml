@@ -192,7 +192,7 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Militia/hauberk.rsi
   - type: CMArmor
     coverage:
-    - Abdomen
+    - Torso
     - Legs
 
 - type: entity
