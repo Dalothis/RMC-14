@@ -13,7 +13,7 @@
     bullet: 20
     bio: 20
     explosionArmor: 15
-    #armor_internaldamage: 20
+    internalDamage: 20
 
 - type: entity
   parent: RMCArmorRoyal
@@ -77,7 +77,7 @@
     bullet: 35 # CLOTHING_ARMOR_HIGHPLUS (bullet)
     explosionArmor: 35 # CLOTHING_ARMOR_HIGHPLUS
     bio: 20 # CLOTHING_ARMOR_MEDIUM
-    #armor_internaldamage: 25
+    internalDamage: 25
   - type: RMCArmorSpeedTier
     speedTier: heavy
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_LOWHEAVY
@@ -176,7 +176,7 @@
     melee: 15
     bullet: 20 # CLOTHING_ARMOR_MEDIUMHIGH
     explosionArmor: 15 # CLOTHING_ARMOR_MEDIUM
-    #armor_internaldamage: 20
+    internalDamage: 20
     coverage:
     - Chest
   - type: RMCArmorSpeedTier
@@ -200,7 +200,7 @@
       bullet: 0 # CLOTHING_ARMOR_NONE
       bio: 0 # CLOTHING_ARMOR_NONE
       explosionArmor: 0 # CLOTHING_ARMOR_NONE
-      #armor_internaldamage: 0
+      internalDamage: 0
     - type: Storage
       grid:
         - 0,0,7,1 # 4 slots

@@ -23,7 +23,7 @@
     bio: 50 
     #rad: 100
     explosionArmor: 15
-    #armor_internaldamage: 15
+    internalDamage: 15
     coverage:
     - AllButHead
   - type: ClothingSpeedModifier
@@ -61,7 +61,7 @@
     bio: 50
     #rad: 100
     explosionArmor: 15
-    #armor_internaldamage: 15
+    internalDamage: 15
   - type: BreathMask
   - type: IdentityBlocker
   - type: IngestionBlocker
@@ -109,7 +109,7 @@
   - type: CMArmor
     melee: 25
     bullet: 25
-    #armor_internaldamage: 20
+    internalDamage: 20
 
 - type: entity
   parent: RMCSuitEVASGO
@@ -120,7 +120,7 @@
   - type: CMArmor
     melee: 25
     bullet: 25
-    #armor_internaldamage: 20
+    internalDamage: 20
   
 - type: entity
   parent: RMCHelmetEVABase
@@ -154,7 +154,7 @@
   - type: CMArmor
     melee: 25
     bullet: 25
-    #armor_internaldamage: 20
+    internalDamage: 20
 
 - type: entity
   parent: RMCHelmetEVABase

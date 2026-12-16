@@ -49,7 +49,7 @@
     bullet: 15
     bio: 10
     explosionArmor: 10
-    #armor_internaldamage: 10
+    internalDamage: 10
     coverage:
     - Torso
     - Arms
@@ -104,7 +104,7 @@
     bullet: 10
     bio: 10
     explosionarmor: 10
-    #armor_internaldamage: 10
+    internalDamage: 10
   - type: ExplosionResistance
     damageCoefficient: 0
     worn: false
@@ -148,7 +148,7 @@
     bullet: 15
     bio: 10
     explosionArmor: 10
-    #armor_internaldamage: 10
+    internalDamage: 10
     coverage:
     - Torso
     - Arms
@@ -190,7 +190,7 @@
     bullet: 0
     bio: 0
     explosionArmor: 0
-    #armor_internaldamage: 0
+    internalDamage: 0
 
 # SPP PCG
 

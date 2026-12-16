@@ -9,7 +9,7 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Misc/biosuit.rsi
   - type: CMArmor
     bio: 100 # CLOTHING_ARMOR_HARDCORE
-    # armor_internaldamage = 10
+    internalDamage: 10
     coverage:
     - AllButHead
 
@@ -84,7 +84,7 @@
     bio: 15
     bullet: 10
     explosionArmor: 10
-    #armor_internaldamage: 10
+    internalDamage: 10
     coverage:
     - AllButHead
   - type: CMHardArmor

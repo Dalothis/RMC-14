@@ -11,7 +11,7 @@
     bullet: 25
     bio: 20
     explosionArmor: 20
-    #armor_internaldamage: 25
+    internalDamage: 25
     coverage:
     - Torso
     - Legs
@@ -42,7 +42,7 @@
     bullet: 25
     bio: 15
     explosionArmor: 20
-    #armor_internaldamage: 25
+    internalDamage: 25
     coverage:
     - Torso
     - Legs
@@ -152,7 +152,7 @@
     bullet: 25
     bio: 15
     explosionArmor: 20
-    #armor_internaldamage: 25
+    internalDamage: 25
     coverage:
     - Torso
     - Legs

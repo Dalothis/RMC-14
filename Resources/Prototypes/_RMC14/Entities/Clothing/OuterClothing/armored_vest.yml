@@ -16,7 +16,7 @@
     bullet: 20
     bio: 20
     explosionArmor: 10
-    #armor_internaldamage: 15
+    internalDamage: 15
     coverage:
     - Torso
   - type: CMHardArmor
@@ -56,7 +56,7 @@
     bullet: 20
     bio: 10
     explosionArmor: 10
-    #armorinternaldamage: 20
+    internalDamage: 20
 
 - type: entity
   parent: RMCArmorVest
@@ -92,7 +92,7 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/Armor/bulletproof/vest.rsi
   - type: CMArmor
     bullet: 30
-    #armor_internaldamage: 20
+    internalDamage: 20
     coverage:
     - Torso
 
@@ -221,7 +221,7 @@
     bullet: 10
     bio: 10
     explosionArmor: 0
-    #armor_internaldamage: 10
+    internalDamage: 10
     coverage:
     - Torso
 #    rad: 10

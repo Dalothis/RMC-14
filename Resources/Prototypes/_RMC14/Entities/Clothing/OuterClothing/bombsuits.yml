@@ -17,7 +17,7 @@
     speedTier: light
   - type: CMArmor
     explosionArmor: 50
-    #armor_internaldamage: 10
+    internalDamage: 10
 
 - type: entity
   parent: RMCSuitBombSuit

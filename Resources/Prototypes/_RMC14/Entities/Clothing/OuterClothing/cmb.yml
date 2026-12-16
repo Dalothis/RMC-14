@@ -15,7 +15,7 @@
     bullet: 25
     bio: 15
     explosionArmor: 20
-    #armor_internaldamage: 25
+    internalDamage: 25
   - type: RMCArmorSpeedTier
     speedTier: medium
   - type: ClothingSpeedModifier # light armor speed
@@ -40,7 +40,7 @@
     bullet: 25
     bio: 15
     explosionArmor: 25
-    #armor_internaldamage: 25
+    internalDamage: 25
   - type: RMCArmorSpeedTier
     speedTier: medium
   - type: ClothingSpeedModifier
@@ -65,7 +65,7 @@
     bullet: 30
     bio: 15
     explosionArmor: 30
-    #armor_internaldamage: 25
+    internalDamage: 25
   - type: RMCArmorSpeedTier
     speedTier: medium
   - type: ClothingSpeedModifier

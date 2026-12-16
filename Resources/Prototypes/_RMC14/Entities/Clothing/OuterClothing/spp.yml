@@ -11,7 +11,7 @@
     bullet: 30 # CLOTHING_ARMOR_HIGH
     bio: 15 # CLOTHING_ARMOR_MEDIUMLOW
     explosionArmor: 20 # CLOTHING_ARMOR_MEDIUM
-    #armor_internaldamage: 30
+    internalDamage: 30
   - type: RMCArmorSpeedTier
     speedTier: medium
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_MEDIUM
@@ -85,7 +85,7 @@
     bullet: 0
     bio: 0
     explosionArmor: 0
-    #armor_internaldamage: 0
+    internalDamage: 0
   - type: RMCArmorSpeedTier
     speedTier: very light
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_VERY_LIGHT
@@ -144,7 +144,7 @@
     bullet: 35 # CLOTHING_ARMOR_HIGHPLUS (bullets)
     bio: 20 # CLOTHING_ARMOR_MEDIUM
     explosionArmor: 30 # CLOTHING_ARMOR_HIGH
-    #armor_internaldamage: 35
+    internalDamage: 35
     coverage:
     - AllButHead
   - type: Storage
@@ -201,7 +201,7 @@
     #energy: 15 # CLOTHING_ARMOR_MEDIUMLOW
     #rad: 20 # CLOTHING_ARMOR_MEDIUM
     explosionArmor: 15 # CLOTHING_ARMOR_MEDIUMLOW
-    #internal: 20 # CLOTHING_ARMOR_MEDIUM
+    internalDamage: 20 # CLOTHING_ARMOR_MEDIUM
     coverage:
     - Chest
   - type: ItemCamouflage
@@ -220,7 +220,7 @@
     bullet: 20
     bio: 15
     explosionArmor: 15
-    #armor_internaldamage: 20
+    internalDamage: 20
     coverage:
     - Chest
     - Arms
@@ -259,7 +259,7 @@
     bullet: 25
     bio: 15
     explosionArmor: 15
-    #armor_internaldamage: 25
+    internalDamage: 25
     coverage:
     - Torso
     - Arms
@@ -286,7 +286,7 @@
     bullet: 25
     bio: 15
     explosionArmor: 15
-    #armor_internaldamage: 25
+    internalDamage: 25
     coverage:
     - Chest
     - Arms
@@ -313,7 +313,7 @@
     bullet: 0
     bio: 0
     explosionArmor: 0
-    #armor_internaldamage: 0
+    internalDamage: 0
   - type: CMHardArmor
   - type: RMCArmorSpeedTier
     speedTier: super light
@@ -343,7 +343,7 @@
     bullet: 10
     bio: 10
     explosionArmor: 10
-    #armor_internaldamage: 10
+    internalDamage: 10
     coverage:
     - Torso
     - Arms
@@ -377,7 +377,7 @@
     bullet: 10
     bio: 10
     explosionArmor: 10
-    #armor_internaldamage: 10
+    internalDamage: 10
     coverage:
     - Torso
     - Arms
@@ -425,7 +425,7 @@
     bullet: 10
     bio: 10
     explosionArmor: 10
-    #armor_internaldamage: 10
+    internalDamage: 10
     coverage:
     - Torso
     - Arms

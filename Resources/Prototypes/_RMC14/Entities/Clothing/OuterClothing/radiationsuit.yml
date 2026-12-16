@@ -11,7 +11,7 @@
   - type: CMArmor
     bio: 30
     #rad: 50
-    #armor_internaldamage: 10
+    internalDamage: 10
     coverage:
     - AllButHead
   - type: ClothingSpeedModifier

@@ -18,7 +18,7 @@
     bullet: 25 # CLOTHING_ARMOR_MEDIUMHIGH
     bio: 20 # CLOTHING_ARMOR_MEDIUM
     explosionArmor: 20 # CLOTHING_ARMOR_MEDIUM
-    #armor_internaldamage: 20
+    internalDamage: 20
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_LIGHT
     walkModifier: 0.725
     sprintModifier: 0.725
@@ -46,7 +46,7 @@
     bullet: 20 # CLOTHING_ARMOR_MEDIUM
     bio: 20 # CLOTHING_ARMOR_MEDIUM
     explosionArmor: 15 # CLOTHING_ARMOR_MEDIUMLOW
-    #armor_internaldamage: 15
+    internalDamage: 15
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_VERY_LIGHT
     walkModifier: 0.897
     sprintModifier: 0.897
@@ -81,7 +81,7 @@
     bullet: 20 # CLOTHING_ARMOR_MEDIUM
     bio: 20 # CLOTHING_ARMOR_MEDIUM
     explosionArmor: 15 # CLOTHING_ARMOR_MEDIUMLOW
-    #armor_internaldamage: 15
+    internalDamage: 15
     coverage:
     - Chest
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_LIGHT
@@ -144,7 +144,7 @@
     bullet: 0
     bio: 0
     explosionArmor: 0
-    #armor_internaldamage: 0
+    internalDamage: 0
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_SUPER_LIGHT
     walkModifier: 0.949
     sprintModifier: 0.949
@@ -202,7 +202,7 @@
     bullet: 50 # CLOTHING_ARMOR_ULTRAHIGH (bullets)
     bio: 20 # CLOTHING_ARMOR_MEDIUM
     explosionArmor: 40 # CLOTHING_ARMOR_VERYHIGH
-    #armor_internaldamage: 25
+    internalDamage: 25
     coverage:
     - Torso
     - Arms
@@ -234,7 +234,7 @@
     bullet: 40
     bio: 20
     explosionArmor: 35
-    #armor_internaldamage: 20
+    internalDamage: 20
   - type: Storage
     grid:
     - 0,0,5,1 # 3 slots
@@ -252,7 +252,7 @@
     bullet: 50 # CLOTHING_ARMOR_ULTRAHIGH (bullets);
     bio: 20 # CLOTHING_ARMOR_MEDIUM
     explosionArmor: 40 # CLOTHING_ARMOR_VERYHIGH
-    #armor_internaldamage: 25
+    internalDamage: 25
     coverage:
     - Torso
     - Arms
@@ -277,7 +277,7 @@
   - type: CMArmor
     bullet: 15 # CLOTHING_ARMOR_MEDIUMLOW
     explosionArmor: 20 # CLOTHING_ARMOR_MEDIUM
-    #armor_internaldamage: 20
+    internalDamage: 20
     coverage:
     - Torso
     - Arms
@@ -303,7 +303,7 @@
     bullet: 20 # CLOTHING_ARMOR_MEDIUM
     bio: 20 # CLOTHING_ARMOR_MEDIUM
     explosionArmor: 20 # CLOTHING_ARMOR_MEDIUM
-    #armor_internaldamage: 10
+    internalDamage: 10
     coverage:
     - Torso
     - Arms
@@ -326,7 +326,7 @@
     bullet: 25 # CLOTHING_ARMOR_MEDIUMHIGH
     bio: 10 # CLOTHING_ARMOR_LOW
     explosionArmor: 25 # CLOTHING_ARMOR_MEDIUMHIGH
-    #armor_internaldamage: 20
+    internalDamage: 20
     coverage:
     - Chest # this is *porbably* an oversight on CM's part
 

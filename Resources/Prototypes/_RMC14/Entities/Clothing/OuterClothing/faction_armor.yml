@@ -14,7 +14,7 @@
     bullet: 30
     bio: 15 # CLOTHING_ARMOR_MEDIUMLOW
     explosionArmor: 40 # CLOTHING_ARMOR_VERYHIGH
-    #armor_internaldamage: 25
+    internalDamage: 25
   - type: RMCArmorSpeedTier
     speedTier: light
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_LIGHT
@@ -51,7 +51,7 @@
     bullet: 20
     bio: 20
     explosionArmor: 20 # CLOTHING_ARMOR_MEDIUM
-    #armor_internaldamage: 20
+    internalDamage: 20
     coverage:
     - Torso
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_VERY_LIGHT
@@ -72,7 +72,7 @@
     bullet: 35 # CLOTHING_ARMOR_HIGHPLUS
     bio: 20
     explosionArmor: 30 # CLOTHING_ARMOR_HIGH
-    #armor_internaldamage: 20
+    internalDamage: 20
     coverage:
     - Torso
     - Arms
@@ -102,7 +102,7 @@
     bullet: 20
     bio: 20
     explosionArmor: 15 # CLOTHING_ARMOR_MEDIUMLOW
-    #armor_internaldamage: 20
+    internalDamage: 20
   - type: RMCArmorSpeedTier
     speedTier: light
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_LIGHT
@@ -127,7 +127,7 @@
     bullet: 15 # CLOTHING_ARMOR_MEDIUMLOW (bullets)
     explosionArmor: 20 # CLOTHING_ARMOR_MEDIUM
     bio: 15 # CLOTHING_ARMOR_MEDIUMLOW
-    #armor_internaldamage: 20
+    internalDamage: 20
     coverage:
     - Torso
     - Arms
@@ -222,7 +222,7 @@
     bullet: 40
     bio: 35
     explosionArmor: 20 # CLOTHING_ARMOR_MEDIUM
-    #armor_internaldamage: 35
+    internalDamage: 35
   - type: RMCArmorSpeedTier
     speedTier: light
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_LIGHT
@@ -244,7 +244,7 @@
     bullet: 55 # CLOTHING_ARMOR_ULTRAHIGHPLUS
     bio: 35
     explosionArmor: 35 # CLOTHING_ARMOR_HIGHPLUS
-    #armor_internaldamage: 45
+    internalDamage: 45
   - type: Storage
     grid:
     - 0,0,1,1 # 1 slot
@@ -314,7 +314,7 @@
     bullet: 25
     bio: 20
     explosionArmor: 20 # CLOTHING_ARMOR_MEDIUM
-    #armor_internaldamage: 25
+    internalDamage: 25
     coverage:
     - Torso
   - type: RMCArmorSpeedTier
@@ -334,7 +334,7 @@
     bullet: 0
     bio: 0
     explosionArmor: 0
-    #armor_internaldamage: 0
+    internalDamage: 0
   - type: RMCArmorSpeedTier
     speedTier: super light
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_SUPER_LIGHT
@@ -361,7 +361,7 @@
     bullet: 20
     explosionArmor: 20 # CLOTHING_ARMOR_MEDIUM
     bio: 10 # CLOTHING_ARMOR_LOW
-    #armor_internaldamage: 10
+    internalDamage: 10
     coverage:
     - Torso
   - type: RMCArmorSpeedTier
@@ -382,4 +382,4 @@
     bullet: 25
     explosionArmor: 50 # CLOTHING_ARMOR_ULTRAHIGH
     bio: 75 # CLOTHING_ARMOR_GIGAHIGHPLUS
-    #armor_internaldamage: 35
+    internalDamage: 35
