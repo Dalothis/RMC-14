@@ -259,7 +259,7 @@
     bullet: 25
     bio: 15
     explosionArmor: 15
-    #armor_internaldamage: 20
+    #armor_internaldamage: 25
     coverage:
     - Torso
     - Arms
