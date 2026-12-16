@@ -144,6 +144,7 @@
     bullet: 0
     bio: 0
     explosionArmor: 0
+    #armor_internaldamage: 0
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_SUPER_LIGHT
     walkModifier: 0.949
     sprintModifier: 0.949
@@ -248,7 +249,7 @@
     sprite: _RMC14/Objects/Clothing/OuterClothing/PMC/commando.rsi
   - type: CMArmor
     melee: 40 # CLOTHING_ARMOR_VERYHIGH (melee);
-    bullet: 50 # CLOTHING_ARMOR_ULTRAHIGH (bullets); going with an intermediate value until more damage types get implemented (more likely to be hit by bullets than melee)
+    bullet: 50 # CLOTHING_ARMOR_ULTRAHIGH (bullets);
     bio: 20 # CLOTHING_ARMOR_MEDIUM
     explosionArmor: 40 # CLOTHING_ARMOR_VERYHIGH
     #armor_internaldamage: 25
@@ -303,6 +304,10 @@
     bio: 20 # CLOTHING_ARMOR_MEDIUM
     explosionArmor: 20 # CLOTHING_ARMOR_MEDIUM
     #armor_internaldamage: 10
+    coverage:
+    - Torso
+    - Arms
+    - Legs
   - type: Storage
     grid:
     - 0,0,5,1 # 3 slots

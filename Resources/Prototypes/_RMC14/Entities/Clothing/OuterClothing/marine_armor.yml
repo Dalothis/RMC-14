@@ -1052,7 +1052,10 @@
     melee: 5
     bullet: 15
     bio: 5
-    explosionArmor: 20
+    explosionArmor: 15
+    #armor_internaldamage: 10
+    coverage:
+    - Chest
   - type: ClothingSpeedModifier # SLOWDOWN_ARMOR_VERY_LIGHT
     walkModifier: 0.897
     sprintModifier: 0.897
