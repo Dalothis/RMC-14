@@ -69,7 +69,7 @@
 
 - type: entity
   parent: RMCHandsVeteranPMC
-  id: RMCHandsVeteranPMCCommando # RMC14 TODO make unacidable
+  id: RMCHandsVeteranPMCCommando #DEATHSQUAD, RMC14 TODO make unacidable
   name: M5X gauntlets
   description: A pair of heavily armored gloves made to complete the M5X exoskeleton armor.
   components:
