@@ -24,7 +24,7 @@
     bullet: 10
     bio: 10
     explosionArmor: 10
-    # armor_internaldamage = 20
+    internalDamage: 20
     # armor_laser = 10
     # armor_energy = 10
     # armor_rad = 10
