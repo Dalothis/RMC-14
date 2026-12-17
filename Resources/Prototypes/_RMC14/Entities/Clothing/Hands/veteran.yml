@@ -79,9 +79,9 @@
     sprite: _RMC14/Objects/Clothing/Hands/Gloves/gauntlets.rsi
   - type: CMArmor
     melee: 40
-    bullet: 15
-    bio: 40
-    explosionArmor: 15
+    bullet: 50
+    explosionArmor: 50
+    internalDamage: 50
 
 # PPO
 - type: entity

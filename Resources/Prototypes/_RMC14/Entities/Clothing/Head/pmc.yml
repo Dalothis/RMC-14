@@ -151,10 +151,10 @@
   - type: Clothing
     sprite: _RMC14/Objects/Clothing/Head/PMC/commando.rsi
   - type: CMArmor
-    melee: 45
-    bullet: 15
-    bio: 45
-    explosionArmor: 15
+    melee: 40
+    bullet: 50
+    bio: 30
+    explosionArmor: 50
     # armor_laser = 15
     # armor_energy = 15
     internalDamage: 30
