@@ -191,16 +191,16 @@
 
 - type: entity
   parent: CMArmorM4PMCSmartGunHarness
-  id: CMArmorM4PMCSmartGunHarnessCommando
+  id: CMArmorM4PMCSmartGunHarnessCommando #DEATHSQUAD
   name: M5Xg exoskeleton gun operator armor
   description: A complex system of overlapping plates intended to render the wearer all but impervious to small arms fire. A passive exoskeleton supports the weight of the armor, allowing a human to carry its massive bulk. This variant is designed to support ML66A Smart Gun.
   components:
   - type: Sprite
     sprite: _RMC14/Objects/Clothing/OuterClothing/PMC/commando.rsi
   - type: CMArmor
-    melee: 30 # CLOTHING_ARMOR_HIGH (melee)
-    bullet: 50 # CLOTHING_ARMOR_ULTRAHIGH (bullets)
-    bio: 20 # CLOTHING_ARMOR_MEDIUM
+    melee: 35 # CLOTHING_ARMOR_HIGHPLUS (melee);
+    bullet: 50 # CLOTHING_ARMOR_ULTRAHIGH (bullets);
+    bio: 35 # CLOTHING_ARMOR_HIGHPLUS
     explosionArmor: 40 # CLOTHING_ARMOR_VERYHIGH
     internalDamage: 25
     coverage:
@@ -241,16 +241,16 @@
 
 - type: entity
   parent: RMCArmorM4PMCNoLight
-  id: CMArmorM4PMCCommando
+  id: CMArmorM4PMCCommando #DEATHSQUAD
   name: M5X exoskeleton armor
   description: A complex system of overlapping plates intended to render the wearer all but impervious to small arms fire. A passive exoskeleton supports the weight of the armor, allowing a human to carry its massive bulk.
   components:
   - type: Sprite
     sprite: _RMC14/Objects/Clothing/OuterClothing/PMC/commando.rsi
   - type: CMArmor
-    melee: 40 # CLOTHING_ARMOR_VERYHIGH (melee);
+    melee: 35 # CLOTHING_ARMOR_HIGHPLUS (melee);
     bullet: 50 # CLOTHING_ARMOR_ULTRAHIGH (bullets);
-    bio: 20 # CLOTHING_ARMOR_MEDIUM
+    bio: 35 # CLOTHING_ARMOR_HIGHPLUS
     explosionArmor: 40 # CLOTHING_ARMOR_VERYHIGH
     internalDamage: 25
     coverage:
