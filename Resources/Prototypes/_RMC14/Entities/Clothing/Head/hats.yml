@@ -947,6 +947,7 @@
     melee: 25
     bullet: 15
     explosionArmor: 10
+    internalDamage: 15
     coverage:
     - Head
     #rad: 50
